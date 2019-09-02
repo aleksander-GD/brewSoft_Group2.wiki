@@ -59,25 +59,25 @@ Discord: Mathias
 
 
 **Jonas Skøtt Nielsen:**
- 
+jonas18
   
 E-mail:  
 Privat: 
-Studie:  
+Studie: jonas18@student.sdu.dk 
 
 Telefon: 
 
-Discord: Terpen
+Discord: 
 
 ***
 
 
 **Jacob Glumby Sørensen:**
- 
+jacso18
   
 E-mail:  
 Privat:   
-Studie: 
+Studie: jacso18@student.sdu.dk
 
 Telefon: 
 
