@@ -1,27 +1,4 @@
 Møde referater
 
-## Tilstede:
-* Aleksander H:
-* Jacob:
-* Jonas:
-* Andreas:
-* Mathias:
-* Aleksander D:
+[Dato: templet](https://github.com/aldus17/beerProductionApplicationGroup2/wiki/referater-Dato-:-template)
 
-## Forberedelse:
-* Forberedelse:
-
-###   Referat:
-* skrives her
-
-***
-##  Vejledermøde
-* Forberedelse:
-* Dagsordenen:
-
-* Status:
-* Punkter til næste møde:
-### Referat:
-* skriv her
-
-***
