@@ -76,12 +76,12 @@ Discord:
 jacso18
   
 E-mail:  
-Privat:   
+Privat: jacobglumby@gmail.com  
 Studie: jacso18@student.sdu.dk
 
-Telefon: 
+Telefon: 41315240
 
-Discord:  
+Discord:Glumby
 
 ***
 
