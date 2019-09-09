@@ -1,4 +1,4 @@
-alhen18, agand18, aldus17, mjako18, jonas18, jacso18
+alhen18, agand18, aldus17, mjako18, jonas18, jacso18, lerav10
 # Kontakt information
 
 
@@ -84,5 +84,14 @@ Telefon: 41315240
 
 Discord: Glumby
 
+**Levan :**
+
+E-mail:
+Privat: 
+Studie: 
+
+Telefon:
+
+Discord: 
 ***
 
