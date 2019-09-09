@@ -1,3 +1,4 @@
+alhen18, agand18, aldus17, mjako18, jonas18, jacso18
 # Kontakt information
 
 
@@ -81,7 +82,7 @@ Studie: jacso18@student.sdu.dk
 
 Telefon: 41315240
 
-Discord:Glumby
+Discord: Glumby
 
 ***
 
