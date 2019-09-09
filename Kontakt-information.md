@@ -20,10 +20,10 @@ Discord: Armadillo
 
 E-mail:
 
-Studie: 
-privat: 
+Studie: agand18@student.sdu.dk
+privat: a.gandrup@hotmail.com
 
-Telefon: 
+Telefon: 40452583
 
 Discord: 
 
