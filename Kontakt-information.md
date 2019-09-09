@@ -18,12 +18,12 @@ Discord: Armadillo
 
 **Andreas Gandrup:**
 
-E-mail:
+E-mail:  
 
-Studie: agand18@student.sdu.dk
-privat: a.gandrup@hotmail.com
+Studie: agand18@student.sdu.dk  
+privat: a.gandrup@hotmail.com  
 
-Telefon: 40452583
+Telefon: 40 45 25 83
 
 Discord: 
 
